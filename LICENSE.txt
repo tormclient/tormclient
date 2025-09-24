@@ -1,0 +1,10 @@
+Last Updated: September 24, 2025
+
+This End User License Agreement (“EULA”) is a legal agreement between you (“User”) and TormClient. By installing, copying, or using TormClient, you agree to be bound by the terms of this agreement. If you do not agree, do not install, copy, or use the software.
+You are granted a personal, limited, non-exclusive, revocable, and non-transferable license to install and use TormClient solely for personal and non-commercial purposes. No intellectual property rights are transferred to you under this agreement.
+You may not modify, decompile, disassemble, reverse engineer, or create derivative works based on the software. You may not distribute, resell, rent, lease, sublicense, or otherwise make the software available to third parties. You may not use TormClient to violate any applicable laws or the terms and conditions of third-party services, including but not limited to game servers.
+All rights, title, and interest in and to the software, including its code, design, graphics, logos, and all related intellectual property, are owned by TormClient or its licensors. All rights not expressly granted are reserved.
+TormClient may provide automatic updates or patches to the software. You agree that such updates are part of the software and subject to the same terms of this EULA
+This software is provided “as is” without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement. TormClient shall not be liable for any damages arising from the use or inability to use the software.
+This EULA is governed by and construed in accordance with the laws of the applicable jurisdiction, without regard to its conflict of law principles. If any provision of this EULA is found to be invalid or unenforceable, the remaining provisions will remain in full force and effect.
+By using TormClient, you acknowledge that you have read, understood, and agreed to this End User License Agreement.
