@@ -1,16 +1,38 @@
-## Hi there 👋
+=====================================
+          TormClient Launcher
+=====================================
 
-<!--
-**tormclient/tormclient** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+TormClient is a custom Minecraft launcher designed for speed, simplicity, and style.
 
-Here are some ideas to get you started:
+-------------------------------------
+FEATURES
+-------------------------------------
+- Fast and lightweight launcher
+- User-friendly interface
+- Built-in updates
+- Cosmetics support 🔮
+- Secure login with Minecraft account
+- Compatible with modern Minecraft versions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-------------------------------------
+INSTALLATION
+-------------------------------------
+1. Download the latest release from the official page.
+2. Extract the files into a folder of your choice.
+3. Run TormClient.exe.
+4. Log in with your Minecraft account and start playing!
+
+-------------------------------------
+LICENSE
+-------------------------------------
+TormClient is proprietary software. 
+By using this software, you agree to the TormClient End User License Agreement (EULA). 
+Do not redistribute, modify, or reverse engineer.
+
+Full EULA: see LICENSE.txt
+
+-------------------------------------
+CREDITS
+-------------------------------------
+Developed by: 3301
+Project: TormClient
